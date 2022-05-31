@@ -1,3 +1,3 @@
 Welcome to the Rendering-Routes wiki!
 
-[Feature List] (./feature-list)
+[Feature List](./feature-list)
