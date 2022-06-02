@@ -62,7 +62,47 @@
 
 ## Reviews
 ### Add review on a route
+  * As a logged in/authorized user, when I am on the homepage ("/"), 
+	I can click on a button that represents a route ("/routes/:routeId"), and click on a button (that says Review) that allows me to POST a 
+    review
+* When I click on Review, I will be redirected to a form ("/:routeId/review") that allows me to fill out text areas/text labeled 
+	Title, Body, userId, and rating of the route.
+	** Then, once all of the required fields are completed, I can click on submit 
+		to post my review about the route, and then be redirected to the route page
+		with my review visible. ("/routes/:routeId")
 ### View reviews on a route
+    * As a logged in/authorized user, when I'm on the home page ("/"), 
+	I can click on a button that redirects to a route ("/routes/:routeId"), and if 
+	they are reviews on the route, I can see the title of the reviews
+* When I click on the title of the reviews ("/routes/:routeId/reviews/:reviewId),
+	 I will be redirected to the review in a form status with Title, Description, Rating,
+	and see the userId of the user who submitted the review and the routeId.
 ### Edit my reviews
+* As a logged in/authorized user on the home page ("/"), 
+	I can click on a link to go to my profile page ("/my-profile/:userId").
+	When there, I can see my reviews listed within a div labeled "My Reviews" 
+		with the title of my reviews listed as anchored ULs
+	If I click on a anchored title, I will be redirected to the review that I 
+		posted ("/reviews/:reviewsId")
+	I will be able to see an "Edit" button, that when clicked, will 
+		redirect to ("/reviews/:reviewsId/edit") and a form 
+		showing the Title, Rating, Description fields with textareas/
+		text fields for submission.
+	When all required fields are filled and changes are made, I can click on a 
+		submit button to POST my changes, and be redirected to the 
+		reviews page of the route ("/routes/:routeId/reviews")
 ### Delete my reviews
+* As a logged in/authorized user on the home page ("/"),
+	I can click on a link to redirect myself to my profile page ("/my-profile/:userId").
+	When there, I can see my reviews listed within a div labeled "My Reviews"
+		with the title of my reviews listed as anchored ULs
+	If I click on an anchored title, I will be redirected to the review that I posted
+		("/reviews/:reviewsId")
+	I will be able to see a "Delete" button, that when clicked, will 
+		populate a small message window within the browser, asking 
+		to confirm the deletion of the review with "Yes" and "No" 
+		options.  
+	If "No" is clicked, then I will be redirected to the reviews page ("/reviews/:reviewsId").
+	If "Yes" is clicked, then I will be redirected to the reviews page with my review
+		absent from view ("reviews/:reviewsId").
 
