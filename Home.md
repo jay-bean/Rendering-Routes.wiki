@@ -5,3 +5,5 @@
 [User Stories](./user-stories)
 
 [Front End Routes](./front-end-routes)
+
+[Database Schema](./database-schema)
