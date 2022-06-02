@@ -3,7 +3,7 @@
 ## Users/Accounts
 ### Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-    * When I'm on the /signup page:
+    * When I'm on the ``/signup page:``
         * I would like to be able to enter my username, email, biography and preferred password on a clearly laid out 
         form.
         * I would like the website to log me in upon successful completion of the sign-up form.
