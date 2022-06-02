@@ -54,7 +54,7 @@
 	    * the dropdown should show “Add to climb list” if I have not added
 ### Update List
 * As a logged in user I want to be able to update my climb lists or climb status
-    * When I am on a ``routes/id:``
+    * When I am on a ``routes/id:`` page:
 	* I should be able to change the climb status by choosing another option in the dropdown list
 	* I should be able to completely reset/clear either or both climb lists
 ### Delete from List
