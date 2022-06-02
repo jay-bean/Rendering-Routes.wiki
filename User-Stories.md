@@ -3,7 +3,7 @@
 ## Users/Accounts
 ### Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-    * When I'm on the ``/signup page:``
+    * When I'm on the ``/signup`` page:
         * I would like to be able to enter my username, email, biography and preferred password on a clearly laid out 
         form.
         * I would like the website to log me in upon successful completion of the sign-up form.
@@ -14,7 +14,7 @@
         * So that I can try again without needing to refill forms I entered valid data into.
 ### Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-    * When I'm on the /login page:
+    * When I'm on the ``/login`` page:
         * I would like to be able to enter my username/email and password on a clearly laid out form.
         * I would like the website to log me in upon successful completion of the form.
             * So that I can seamlessly access the site's functionality
@@ -23,8 +23,8 @@
         valid entries (except my password).
             * So that I can try again without needing to refill forms I entered valid data into.
 ### Demo user
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
-    * When I'm on either the /signup or /login pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the ``/signup`` and ``/login`` pages to allow me to visit the site as a guest without signing up or logging in.
+    * When I'm on either the ``/signup`` or ``/login`` pages:
         * I can click on a Demo User button to log me in and allow me to view pages but I won't be able to submit any 
         posts
             * So that I can view the site's features and functionality without needing to stop and enter credentials.
@@ -42,24 +42,24 @@
 ## Climb Lists
 ### Add to Climb List
 * As a logged in user, I can add a route to either a "want to climb" list or a "have climbed" list
-    * when I'm on a routes/id: page:
+    * when I'm on a ``routes/id:`` page:
 	* there should be a drop down menu that allows me to change climb status 
 		* changing the status will add the route to one of the list
 ### View Climb List
 * As a logged in user, I want to be able to view my two climb lists
-    * when I’m on /my-climb-list page:
+    * when I’m on ``/my-climb-list`` page:
         * I can see two of my climb lists with all the routes in both lists
     * when I am on a /routes/:id page:
 	* I can see the climb status: Add to climb list, Want to climb, Have Climbed
 	    * the dropdown should show “Add to climb list” if I have not added
 ### Update List
 * As a logged in user I want to be able to update my climb lists or climb status
-    * When I am on a routes/id:
+    * When I am on a ``routes/id:``
 	* I should be able to change the climb status by choosing another option in the dropdown list
 	* I should be able to completely reset/clear either or both climb lists
 ### Delete from List
 * As a logged in user I want to be able to delete from my climb lists
-    * When I am on /my-climb-list page:
+    * When I am on ``/my-climb-list`` page:
 	* I should be able to delete individual routes in either climb list
 	* I should be able to completely reset/clear either or both climb lists
 
