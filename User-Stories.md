@@ -41,9 +41,27 @@
 
 ## Climb Lists
 ### Add to Climb List
+* As a logged in user, I can add a route to either a "want to climb" list or a "have climbed" list
+    * While on a routes/id: page:
+	*there should be a drop down menu that allows me to change climb status 
+		*changing the status will add the route to one of the list
 ### View Climb List
+*As a logged in user, I want to be able to view my two climb lists
+	*when I’m on /my-climb-list page:
+		*I can see two of my climb lists with all the routes in both lists
+	*when I am on a /routes/:id page:
+		*I can see the climb status: Add to climb list, Want to climb, Have Climbed
+			*the dropdown should show “Add to climb list” if I have not added
 ### Update List
-### Edit/Delete from List
+*As a logged in user I want to be able to update my climb lists or climb status
+	*When I am on a routes/id:
+		*I should be able to change the climb status by choosing another option in the dropdown list
+		*I should be able to completely reset/clear either or both climb lists
+### Delete from List
+*As a logged in user I want to be able to delete from my climb lists
+	*When I am on /my-climb-list page:
+		*I should be able to delete individual routes in either climb list
+		*I should be able to completely reset/clear either or both climb lists
 
 ## Routes
 ### Add a route post
