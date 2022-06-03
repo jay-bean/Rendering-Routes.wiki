@@ -76,6 +76,16 @@
 
 ## Crags
 ### Add a crag post
+  * As a registered and authorized user, I want to be able to easily post a new crag to the website.
+    * When I am on the /home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
+        * Once redirected to the /crags page I would like to easily find a button that allows me to add a crag to the list of crags.
+            * Clicking the add crag button will populate a form that has the fields to fill in to create a new crag. I will fill in the name, location and description of the crag, with an optional image to add. 
+            * When I have all of the fields filled out I want an easy to find submit button to add my crag to the page.
+            * When I have successfully created a crag I would like to be redirected to that specific crag page.
+                    * So that I can add a crag to the website with ease.
+    * When I enter invalid data on the crag form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+            * So that I can try again without needing to refill forms I entered valid data into.
 ### View all crags
 ### View individual crag and all its routes
 ### View all crags I created
