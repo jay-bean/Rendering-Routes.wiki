@@ -1,6 +1,6 @@
 # User Stories
 
-## Users/Accounts
+# Users/Accounts
 ### Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
     * When I'm on the ``/signup`` page:
@@ -66,7 +66,7 @@
 	* I should be able to delete individual routes in either climb list
 	* I should be able to completely reset/clear either or both climb lists
 
-## Routes
+# Routes
 ### Add a route post
 * As a registered and authorized user, I want to be able to create a new route post via a post form.
     * When I'm on the /new-post page:
@@ -107,7 +107,7 @@
         * I would like a confirmation after pressing the delete button.
         * So I can confirm my delete action in case of an accidental press of the button.
 
-## Crags
+# Crags
 ### Add a crag post
   * As a registered and authorized user, I want to be able to easily post a new crag to the website.
     * When I am on the /home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
@@ -149,7 +149,7 @@
             * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
                 * So that I can try again without needing to refill forms I entered valid data into.
 
-## Reviews
+# Reviews
 ### Add review on a route
   * As a logged in/authorized user, when I am on the homepage ("/"), 
 	I can click on a button that represents a route ("/routes/:routeId"), and click on a button (that says Review) that allows me to POST a 
