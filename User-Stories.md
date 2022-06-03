@@ -179,8 +179,8 @@
 
     * If I click on a anchored title, I will be redirected to the review that I 
 	* posted ("/reviews/:reviewsId").
-	* I will be able to see an "Edit" button, that when clicked, will redirect to ("/reviews/:reviewsId/edit") 
-            * and a form showing the Title, Rating, Description fields with textareas/text fields for submission.
+	* I will be able to see an "Edit" button, that when clicked, will redirect to ("/reviews/:reviewsId/edit"), 
+        * and a form showing the Title, Rating, Description fields with textareas/text fields for submission.
         * When all required fields are filled and changes are made, 
             * I can click on a submit button to POST my changes, 
                 * and be redirected to the reviews page of the route ("/routes/:routeId/reviews").
