@@ -11,31 +11,43 @@
 
 
 # ``/sign-up``
-This page displays a sign up form
+This page displays a sign up form.
 * ``GET /sign-up``
 * ``POST /sign-up``
 
 # ``/log-in``
+This page displays a log in form.
 * ``GET /log-in``
 * ``POST /log-in``
 
-# ``/users``
-* ``GET /users/:id``
-* ``PATCH /users/:id``
-* ``GET /users/:id/climb-list/:climbListId``
-* ``PATCH /users/:id/climb-list/:climbListId``
-* ``DELETE /users/:id/climb-list/:climbListId``
+# ``/users/:userId``
+This page displays a users information.
+* ``GET /users/:userId``
+* ``PATCH /users/:userId``
+* ``DELETE /users/:userId``
+
+# ``/users/:userId/climb-list``
+This page displays a users climb list.
+* ``GET /users/:userId/climb-list``
+* ``POST /users/:userId/climb-list``
+* ``PATCH /users/:userId/climb-list``
+* ``DELETE /users/:userId/climb-list``
 
 # ``/crags``
+This page displays all known crags.
 * ``GET /crags``
-* ``GET /crags/:cragId``
 * ``POST /crags``
+
+#``/crags/:cragId``
+This page displays an individual crag.
+* ``GET /crags/:cragId``
 * ``PATCH /crags/cragId``
 
 # ``/routes``
+This page displays all known routes.
 * ``GET /routes``
+* ``POST /routes``
+
+#``/routes/:routeId``
+This page displays an individual route.
 * ``GET /routes/:routeId``
-* ``GET /routes/:routeId/comments``
-* ``POST /routes/:routeId/comments``
-* ``PATCH /reviews/:reviewId``
-* ``DELETE /reviews/:reviewId``
