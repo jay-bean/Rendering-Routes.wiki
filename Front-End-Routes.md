@@ -37,5 +37,5 @@ This page displays a sign up form
 * ``GET /routes/:routeId``
 * ``GET /routes/:routeId/comments``
 * ``POST /routes/:routeId/comments``
-* ``PATCH /comments/:commentId``
-* ``DELETE /comments/:commentId``
+* ``PATCH /reviews/:reviewId``
+* ``DELETE /reviews/:reviewId``
