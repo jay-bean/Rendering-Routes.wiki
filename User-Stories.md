@@ -87,6 +87,9 @@
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
             * So that I can try again without needing to refill forms I entered valid data into.
 ### View all crags
+  * As an unregistered or registered user, I want to be able to view all of the crags on the website.
+    * When I am on the /home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
+        * So that I can easily navigate to the crags.
 ### View individual crag and all its routes
 ### View all crags I created
 ### Edit my crag posts
