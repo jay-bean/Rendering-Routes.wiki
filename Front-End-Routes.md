@@ -1,19 +1,12 @@
 # Front End Routes
 
 # Navbar
-Route to Home:
-
-* ``GET /``
-Route to sign up form
-* ``GET /sign-up``
-Route to log in form
-* ``GET /log-in``
-Redirect back to home after logging out
-* ``GET /log-out``
-Route to page with all crags
-* ``GET /crags``
-Route to page with all routes
-* ``GET /routes``
+* Route to Home: ``GET /``
+* Route to sign up form: ``GET /sign-up``
+* Route to log in form: ``GET /log-in``
+* Redirect back to home after logging out: ``GET /log-out``
+* Route to page with all crags: ``GET /crags``
+* Route to page with all routes: ``GET /routes``
 
 
 # ``/sign-up``
