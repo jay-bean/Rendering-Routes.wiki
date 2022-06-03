@@ -165,10 +165,11 @@
 ### View reviews on a route
     * As a logged in/authorized user, when I'm on the home page ("/"), 
         * I can click on a button that redirects to a route ("/routes/:routeId"), 
-        * and if they are reviews on the route, I can see the title of the reviews.
+            * and if they are reviews on the route, I can see the title of the reviews.
     * When I click on the title of the reviews ("/routes/:routeId/reviews/:reviewId),
         * I will be redirected to the review in a form status with Title, Description, Rating,
 	    * and see the userId of the user who submitted the review and the routeId.
+
 ### Edit my reviews
 * As a logged in/authorized user on the home page ("/"), 
     * I can click on a link to go to my profile page ("/my-profile/:userId").
