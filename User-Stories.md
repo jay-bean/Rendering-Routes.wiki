@@ -68,11 +68,44 @@
 
 ## Routes
 ### Add a route post
+* As a registered and authorized user, I want to be able to create a new route post via a post form.
+    * When I'm on the /new-post page:
+        * I would like to be able to enter a title, description, optional image link, difficulty, type, and protection option.
+        * I would like the website to redirect me to my new post upon successful completion of the new-post form.
+    * When I enter invalid data on the new-post form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+        * So that I can try again without needing to refill forms I entered valid data into.
 ### View individual route
+* As a unregistered or registered user, I want to be able to view an individual route post.
+    * When I'm on the /routes/:routeId page:
+        * I would like to be able to clearly view the posts title, description, image, difficulty, type, and protection information.
+        * I would like to view other users comments in a clearly ordered list.
+        * I would like to view the routes rating.
 ### View all routes
+* As a unregistered or registered user, I want to be able to view a page with all route posts.
+    * When I'm on the /all-routes page:
+        * I would like to be able to clearly view all route posts titles and images.
+        * I would like the ability to click on any route post and be redirected to its own individual page.
+        * So I can explore any route that peaks my interest.
 ### View all routes I as a user created
+* As a registered user, I want to be able to view a page with all of my created route posts.
+    * When I'm on the /my-routes page:
+        * I would like to be able to clearly view all route posts that I have created with their respective titles.
+        * I would like the option to edit or delete each of my route posts.
+        * I would like to be redirected to the individual route post upon clicking the respective list item.
 ### Edit my route posts
+* As a registered user, I want to be able to edit an individual route post that I have created via an edit form.
+    * When I'm on the /routes/:routeId page:
+        * I would like a clearly laid out form of every element in the post.
+        * I would like a cancel button that hides the edit form.
+        * I would like a clear submit button with a confirmation pop-up.
+        * So I can confirm my new route details.
 ### Delete my route posts
+* As a registered user, I want to be able to delete an individual route post that I have created via a delete button.
+    * When I'm on the /routes/:routeId page:
+        * I would like a clear delete button.
+        * I would like a confirmation after pressing the delete button.
+        * So I can confirm my delete action in case of an accidental press of the button.
 
 ## Crags
 ### Add a crag post
