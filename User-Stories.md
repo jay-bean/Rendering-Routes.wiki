@@ -91,6 +91,12 @@
     * When I am on the /home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
         * So that I can easily navigate to the crags.
 ### View individual crag and all its routes
+  * As an unregistered or registered user, I want to be able to easily view an individual crag on the website
+    * When I am on the /crags page, I would like to easily click on a crag link that will redirect me to that individual crag
+        * So that I can easily view a specific crag
+    * If I know what specific crag I would like to look up I would also like the option to type the name of the crag into the search bar located in the navigation bar at the top of the page
+        * When I press enter it will redirect me to that crag's page
+            * So the I can easily look up a specific crag
 ### View all crags I created
 ### Edit my crag posts
 
