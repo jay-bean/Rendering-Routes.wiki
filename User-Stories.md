@@ -167,7 +167,7 @@
     * I can click on a button that redirects to a route ("/routes/:routeId").
         * If there are reviews on the route, I can see the title of the reviews.
 * When I click on the title of the reviews ("/routes/:routeId/reviews/:reviewId),
-    * I will be redirected t othe review in a form status with 
+    * I will be redirected to the review in a form status with 
         * Title, Description, Rating,
         * and will see the userId of the use who submitted the review and the routeId.
 
@@ -179,12 +179,11 @@
 
     * If I click on a anchored title, I will be redirected to the review that I 
 	* posted ("/reviews/:reviewsId").
-	* I will be able to see an "Edit" button, that when clicked,
-            * will redirect to ("/reviews/:reviewsId/edit") 
-                * and a form showing the Title, Rating, Description fields with textareas/text fields for submission.
-            * When all required fields are filled and changes are made, 
-                * I can click on a submit button to POST my changes, 
-                    * and be redirected to the reviews page of the route ("/routes/:routeId/reviews").
+	* I will be able to see an "Edit" button, that when clicked, will redirect to ("/reviews/:reviewsId/edit") 
+            * and a form showing the Title, Rating, Description fields with textareas/text fields for submission.
+        * When all required fields are filled and changes are made, 
+            * I can click on a submit button to POST my changes, 
+                * and be redirected to the reviews page of the route ("/routes/:routeId/reviews").
 
 ### Delete my reviews
 * As a logged in/authorized user on the home page ("/"),
