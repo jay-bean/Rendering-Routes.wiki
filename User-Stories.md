@@ -44,10 +44,13 @@
 * As a logged in user, I can add a route to either a "want to climb" list or a "have climbed" list
     * when I'm on a ``routes/id:`` page:
 	* there should be a drop down menu that allows me to change climb status 
+                * the dropdown menu will include only two options: 
+                    * Add to my have climbed
+                    * Add to my want to climb
 		* changing the status will add the route to one of the list
 ### View Climb List
 * As a logged in user, I want to be able to view my two climb lists
-    * when I’m on ``/my-climb-list`` page:
+    * when I’m on my profile, I can see link that will redirect me to ``/my-climb-list`` page:
         * I can see two of my climb lists with all the routes in both lists
     * when I am on a /routes/:id page:
 	* I can see the climb status: Add to climb list, Want to climb, Have Climbed
