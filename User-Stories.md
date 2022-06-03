@@ -177,8 +177,7 @@
         * When there, I can see my reviews listed within a div labeled "My Reviews" 
 	    * with the title of my reviews listed as anchored ULs.
 
-    * If I click on a anchored title, I will be redirected to the review that I 
-	* posted ("/reviews/:reviewsId").
+    * If I click on a anchored title, I will be redirected to the review that I posted ("/reviews/:reviewsId").
 	* I will be able to see an "Edit" button, that when clicked, will redirect to ("/reviews/:reviewsId/edit"), 
         * and a form showing the Title, Rating, Description fields with textareas/text fields for submission.
         * When all required fields are filled and changes are made, 
