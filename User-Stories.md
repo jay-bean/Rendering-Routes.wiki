@@ -44,22 +44,22 @@
 * As a logged in user, I can add a route to either a "want to climb" list or a "have climbed" list
     * when I'm on a ``routes/id:`` page:
 	* there should be a drop down menu that allows me to change climb status 
-                * the dropdown menu will include only two options: 
-                    * Add to my have climbed
-                    * Add to my want to climb
-		* changing the status will add the route to one of the list
+        * the dropdown menu will include only two options: 
+            * Add to my have climbed
+            * Add to my want to climb
+            * changing the status will add the route to one of the lists
 ### View Climb List
 * As a logged in user, I want to be able to view my two climb lists
-    * when I’m on my profile, I can see link that will redirect me to ``/my-climb-list`` page:
+    * when I’m on my profile, I can click on a link that will redirect me to ``/my-climb-list`` page:
         * I can see two of my climb lists with all the routes in both lists
     * when I am on a /routes/:id page:
 	* I can see the climb status: Add to climb list, Want to climb, Have Climbed
-	    * the dropdown should show “Add to climb list” if I have not added
+	    * the dropdown should show “Add to climb list” if I have not added to either list
 ### Update List
 * As a logged in user I want to be able to update my climb lists or climb status
     * When I am on a ``routes/id:`` page:
-	* I should be able to change the climb status by choosing another option in the dropdown list
-	* I should be able to completely reset/clear either or both climb lists
+	* I should be able to change/update the climb status by choosing the other option in the dropdown list
+        * I should not be able to delete from my lists on this page or from the dropdown menu
 ### Delete from List
 * As a logged in user I want to be able to delete from my climb lists
     * When I am on ``/my-climb-list`` page:
