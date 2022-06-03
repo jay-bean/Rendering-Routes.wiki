@@ -38,7 +38,7 @@ This page displays all known crags.
 * ``GET /crags``
 * ``POST /crags``
 
-#``/crags/:cragId``
+# ``/crags/:cragId``
 This page displays an individual crag.
 * ``GET /crags/:cragId``
 * ``PATCH /crags/cragId``
@@ -48,6 +48,6 @@ This page displays all known routes.
 * ``GET /routes``
 * ``POST /routes``
 
-#``/routes/:routeId``
+# ``/routes/:routeId``
 This page displays an individual route.
 * ``GET /routes/:routeId``
