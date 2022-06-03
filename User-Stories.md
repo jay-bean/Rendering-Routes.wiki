@@ -98,7 +98,23 @@
         * When I press enter it will redirect me to that crag's page
             * So the I can easily look up a specific crag
 ### View all crags I created
+  * As a registered and authorized user, I want to view all of the crags that I have created.
+    * From the /home page I would like to easily find the profile button on the navigation bar to redirect myself to my profile page.
+        * When on the /my-profile page, I would like to easily find a tab that says ‘my crags’, and when clicked will take me to all the crags that I have created.
+            * So that I can view all of the crags I have created with ease.
 ### Edit my crag posts
+  * As a registered and authorized user, I want to be able to go into the crags that I have created and be able to edit them. I will only have access to edit the crags I have created.
+    * From the /home page I would like to easily find the profile button on the navigation bar to redirect myself to my profile page.
+        * When on the /my-profile page, I would like to easily find a tab that when clicked will take me to all the crags that I have created.
+            * From there I would like to edit a specific crag with an easy to find edit button.
+                * When I click the edit button a form will populate to edit the crag.
+                    *  I will edit the name, location and description of the crag, with an optional image to edit. 
+                    * When I have all of the fields filled out that I want to change, I will click an easy to find submit button .
+                    * When I have successfully edited a crag, I would like to see those changes on /my-crags page
+                            * So that I can edit a crag with ease.
+        * When I enter invalid data on the crag form:
+            * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+                * So that I can try again without needing to refill forms I entered valid data into.
 
 ## Reviews
 ### Add review on a route
