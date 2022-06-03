@@ -1,7 +1,8 @@
 # Front End Routes
 
 # Navbar
-Route to Home
+Route to Home:
+
 * ``GET /``
 Route to sign up form
 * ``GET /sign-up``
