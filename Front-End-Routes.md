@@ -2,17 +2,17 @@
 
 # Navbar
 Route to Home
-   * ``GET /``
+    * ``GET /``
 Route to sign up form
-   * ``GET /sign-up``
+    * ``GET /sign-up``
 Route to log in form
-   * ``GET /log-in``
+    * ``GET /log-in``
 Redirect back to home after logging out
-   * ``GET /log-out``
+    * ``GET /log-out``
 Route to page with all crags
-   * ``GET /crags``
+    * ``GET /crags``
 Route to page with all routes
-   * ``GET /routes``
+    * ``GET /routes``
 
 
 # ``/sign-up``
