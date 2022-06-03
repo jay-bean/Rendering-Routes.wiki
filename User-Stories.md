@@ -100,12 +100,6 @@
         * I would like a cancel button that hides the edit form.
         * I would like a clear submit button with a confirmation pop-up.
         * So I can confirm my new route details.
-### Delete my route posts
-* As a registered user, I want to be able to delete an individual route post that I have created via a delete button.
-    * When I'm on the /routes/:routeId page:
-        * I would like a clear delete button.
-        * I would like a confirmation after pressing the delete button.
-        * So I can confirm my delete action in case of an accidental press of the button.
 
 # Crags
 ### Add a crag post
