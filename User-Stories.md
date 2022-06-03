@@ -39,7 +39,7 @@
     * There I can change email, password, biography, username
         * So that I can easily update my profile anytime
 
-## Climb Lists
+# Climb Lists
 ### Add to Climb List
 * As a logged in user, I can add a route to either a "want to climb" list or a "have climbed" list
     * when I'm on a ``routes/id:`` page:
