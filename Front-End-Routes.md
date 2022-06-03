@@ -2,7 +2,7 @@
 
 # Navbar
 * Route to Home: ``GET /`` 
-    * Home page will look different depending if user is logged in or not
+    * Home page will look different depending on if user is logged in or not
 * Route to sign up form: ``GET /sign-up``
 * Route to log in form: ``GET /log-in``
 * Redirect back to home after logging out: ``GET /log-out``
