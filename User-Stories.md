@@ -163,18 +163,20 @@
             * with my review visible. ("/routes/:routeId").
 
 ### View reviews on a route
-    * As a logged in/authorized user, when I'm on the home page ("/"), 
-        * I can click on a button that redirects to a route ("/routes/:routeId"), 
-            * and if they are reviews on the route, I can see the title of the reviews.
-    * When I click on the title of the reviews ("/routes/:routeId/reviews/:reviewId),
-        * I will be redirected to the review in a form status with Title, Description, Rating,
-	    * and see the userId of the user who submitted the review and the routeId.
+* As a logged in/authorized user, when I'm on the home page ("/"),
+    * I can click on a button that redirects to a route ("/routes/:routeId").
+        * If there are reviews on the route, I can see the title of the reviews.
+* When I click on the title of the reviews ("/routes/:routeId/reviews/:reviewId),
+    * I will be redirected t othe review in a form status with 
+        * Title, Description, Rating,
+        * and will see the userId of the use who submitted the review and the routeId.
 
 ### Edit my reviews
 * As a logged in/authorized user on the home page ("/"), 
     * I can click on a link to go to my profile page ("/my-profile/:userId").
         * When there, I can see my reviews listed within a div labeled "My Reviews" 
 	    * with the title of my reviews listed as anchored ULs.
+
     * If I click on a anchored title, I will be redirected to the review that I 
 	* posted ("/reviews/:reviewsId").
 	* I will be able to see an "Edit" button, that when clicked,
