@@ -3,6 +3,9 @@
 ## [Feature List](./feature-list)
 - List of features for the MVP
 
+## [API Documentation](./api-documentation)
+- How to use our API
+
 ## [User Stories](./user-stories)
 - List of user stories for each feature and their respective acceptance criteria
 
