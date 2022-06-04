@@ -10,6 +10,16 @@ Schema of the PostgresQL database
 | email       | string        | not null, unique |
 | biography   | string        | optional         |
 
+# ``Crags``
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| id          | integer   | (PK), not null   |
+| name        | string    | not null, unique |
+| location    | string    | not null         |
+| description | text      | not null         |
+| imgUrl      | string    | optional         |
+| userId      | integer   | (FK), not null   |
+
 # ``Routes``
 | Column Name | Data Type | Details          |
 |-------------|-----------|------------------|
