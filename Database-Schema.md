@@ -1,4 +1,4 @@
-# Schema of the PostgresQL database
+# Schema of the PostgreSQL database
 ![](https://i.imgur.com/zBjfAfG.png)
 
 # ``Users``
