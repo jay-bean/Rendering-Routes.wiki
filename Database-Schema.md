@@ -9,3 +9,17 @@ Schema of the PostgresQL database
 | password    | string.binary | not null         |
 | email       | string        | not null, unique |
 | biography   | string        | optional         |
+
+# ``Routes``
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| id          | integer   | (PK), not null   |
+| name        | string    | not null, unique |
+| description | text      | not null         |
+| imgUrl      | string    | optional         |
+| difficulty  | string    | not null         |
+| type        | string    | not null         |
+| height      | integer   | not null         |
+| protection  | string    | not null         |
+| userId      | integer   | (FK), not null   |
+| cragId      | integer   | (FK), not null   |
