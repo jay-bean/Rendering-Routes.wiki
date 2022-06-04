@@ -1,5 +1,5 @@
 Schema of the PostgresQL database
-![](https://i.imgur.com/FxtXPFP.png)
+![](https://i.imgur.com/zBjfAfG.png)
 
 # ``Users``
 | Column Name | Data Type     | Details          |
