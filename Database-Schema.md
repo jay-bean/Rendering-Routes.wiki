@@ -43,3 +43,11 @@ Schema of the PostgresQL database
 | rating      | integer   | not null       |
 | userId      | integer   | (FK), not null |
 | routeId     | integer   | (FK), not null |
+
+# ``climbList``
+| Column Name | Data Type | Details        |
+|-------------|-----------|----------------|
+| id          | integer   | (PK), not null |
+| userId      | integer   | (FK), not null |
+| routeId     | integer   | (FK), not null |
+| haveClimbed | boolean   | not null       |
