@@ -1,7 +1,7 @@
 Schema of the PostgresQL database
 ![](https://i.imgur.com/FxtXPFP.png)
 
-#``Users``
+# ``Users``
 | Column Name | Data Type     | Details          |
 |-------------|---------------|------------------|
 | id          | integer       | (PK), not null   |
