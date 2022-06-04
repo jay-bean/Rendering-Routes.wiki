@@ -33,3 +33,13 @@ Schema of the PostgresQL database
 | protection  | string    | not null         |
 | userId      | integer   | (FK), not null   |
 | cragId      | integer   | (FK), not null   |
+
+# ``Reviews``
+| Column Name | Data Type | Details        |
+|-------------|-----------|----------------|
+| id          | integer   | (PK), not null |
+| title       | string    | not null       |
+| description | string    | not null       |
+| rating      | integer   | not null       |
+| userId      | integer   | (FK), not null |
+| routeId     | integer   | (FK), not null |
