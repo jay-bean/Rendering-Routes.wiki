@@ -113,6 +113,27 @@
     * When I enter invalid data on the crag form:
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
             * So that I can try again without needing to refill forms I entered valid data into.
+
+- [ ] Display ‘Crags’ tab in the navigation bar
+- [ ] User can click on the ‘Crags’ tab
+- [ ] Once clicked it will direct them to a page with a list of all crags
+- [ ] ‘Add Crag’ button will be displayed at the top of the list of all crags
+- [ ] When clicked it will direct the user to a form to fill out
+- [ ] ’Submit’ button at the bottom of form is displayed
+- [ ] When user correctly enters all fields when clicked it will create the crag and direct user to that crag’s page
+- [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
+
+- [ ] Display a profile icon in the navigation bar
+- [ ] User clicks on the profile icon to get to their profile
+- [ ] Display a ‘my crags’ tab on the user profile
+- [ ] User can click on ‘my crags’ tab
+- [ ] When clicked it will expand and show the crags they have created
+- [ ] ‘Add Crag’ button is displayed at the top
+- [ ] When clicked it will redirect them to a form to fill out
+- [ ] ’Submit’ button at the bottom of form is displayed
+- [ ] When user correctly enters all fields when clicked it will create the crag and direct user to that crag’s page
+- [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
+
 ### View all crags
   * As an unregistered or registered user, I want to be able to view all of the crags on the website.
     * When I am on the /home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
@@ -178,14 +199,16 @@
 - [ ] When clicked it will redirect them to the crag
 - [ ] User’s crags will display an ‘Edit’ button
 - [ ] Once clicked it will display a form to update the crag
-- [ ] When user correctly enters all fields it will update the crag and go to that crag’s page
-- [ ] If user enters fields incorrectly form will inform them and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
+- [ ] ’Submit’ button at the bottom of form is displayed
+- [ ] When user correctly enters all fields when clicked it will update the crag and direct user to that crag’s page
+- [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
 
 - [ ] User can also type in the search in the navigation bar for the specific crag they want to edit
 - [ ] When on the crags page, as long as it’s the users crag an ‘Edit’ button will be displayed
 - [ ] Once clicked it will display a form to update the crag
-- [ ] When user correctly enters all fields it will update the crag and go to that crag’s page
-- [ ] If user enters fields incorrectly form will inform them and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
+- [ ] ’Submit’ button at the bottom of form is displayed
+- [ ] When user correctly enters all fields when clicked it will update the crag and direct user to that crag’s page
+- [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
 
 # Reviews
 ### Add review on a route
