@@ -75,6 +75,11 @@
     * When I enter invalid data on the new-post form:
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
         * So that I can try again without needing to refill forms I entered valid data into.
+<details>
+    <section>Acceptance Criteria</section>
+- [ ] test
+- [ ] test
+</details>
 ### View individual route
 * As a unregistered or registered user, I want to be able to view an individual route post.
     * When I'm on the /routes/:routeId page:
