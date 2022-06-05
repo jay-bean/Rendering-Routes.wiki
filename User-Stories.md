@@ -19,7 +19,7 @@
 - [ ] User clicks the ‘sign up’ button and it takes them to a sign up form
 - [ ] User fills in all required fields
 - [ ] ’Submit’ button at the bottom of form is displayed
-- [ ] When user correctly enters all fields, when clicked, it will welcome the user and redirect them to the home page
+- [ ] When user correctly enters all fields, when clicked, it will welcome the user and redirect them to the users profile
 - [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
 
 </details>
