@@ -104,10 +104,10 @@
     <summary>Acceptance Criteria</summary>
 
 - [ ] Display a drop down menu on the route page
-- [ ] Drop down will display "Add to climb list"
+- [ ] Dropdown will have default display "Add to climb list"
 - [ ] User can select between "want to climb" and "have climbed"
-- [ ] Choosing either option will add route to user's climb list
-- [ ] The status of the dropdown menu will remain the same upon refresh/logging back in until user changes it
+- [ ] Choosing either option will add that route to the user's chosen climb list
+- [ ] The status of the dropdown menu will remain the same upon refresh/logging back in 
 
 </details>
 
@@ -121,9 +121,9 @@
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] Display links to climb list on logged in user's profile page
-- [ ] User clicks on link and will be redirected to climb list page
-- [ ] A logged in user can see the climb list links on other users profile
+- [ ] Display links to climb lists on logged in user's profile page
+- [ ] User clicks on link and will be redirected to climb lists page
+- [ ] A logged in user can see the climb lists links on other users profile pages
 
 </details>
 
@@ -135,9 +135,9 @@
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] A logged in user can see climb status on the route page
-- [ ] User can change climb status by choosing the other option in the drop down menu
-- [ ] Once user updates the status, the route will be removed from the previous list and added to the new list
+- [ ] A logged in user can see climb status for each route on that individual route page
+- [ ] User can change climb status by choosing the other option in the dropdown menu
+- [ ] Once user updates their status, the route will be removed from the previous list and added to the new list
 
 </details>
 
@@ -150,11 +150,11 @@
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] A logged in user can click on the climb list links on their profile page
-- [ ] User will be redirected to their climb lists page which shows all the routes user added to both lists
+- [ ] A logged in user can click on the climb lists links on their profile page
+- [ ] User will be redirected to their climb lists page which will display all the routes user has added to both lists
 - [ ] There will be a button or option for the user to delete individual routes in their lists
 - [ ] When the user clicks on the delete individual route button, there will be a pop up to confirm deletion
-- [ ] If the user clicks "confirm" the route will be removed from the list
+- [ ] If the user clicks "confirm", the route will be removed from the list
 - [ ] The user's climb status of the deleted route will be reset on that route's individual page as well
 - [ ] If the user clicks on "I don't want to delete" the pop up will close and nothing will happen
 - [ ] There will be a button or option for the user to completely clear either or both lists
