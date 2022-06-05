@@ -53,6 +53,24 @@
         * I can click on a Demo User button to log me in and allow me to view pages but I won't be able to submit any 
         posts
             * So that I can view the site's features and functionality without needing to stop and enter credentials.
+<details>
+    <summary>Acceptance Criteria</summary>
+
+- [ ] A demo user is created in the database
+- [ ] The demo user has all of the necessary privileges needed to properly interact with the site
+
+- [ ] Display a ‘sign up’ button on the navigation bar
+- [ ] User can click the ‘sign up’ button and it takes them to a sign up page
+- [ ] Display a 'log in as demo user' link on the sign up form
+- [ ] Upon clicking that link, the user is signed in as the demo user and redirected to the home page
+
+- [ ] Display a ‘log in’ button on the navigation bar
+- [ ] User can click the ‘log in’ button and it takes them to a log in page
+- [ ] Display a 'log in as demo user' link on the log in form
+- [ ] Upon clicking that link, the user is signed in as the demo user and redirected to the home page
+
+</details>
+
 ### Log out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
     * While on any page of the site:
