@@ -117,18 +117,44 @@
   * As an unregistered or registered user, I want to be able to view all of the crags on the website.
     * When I am on the /home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
         * So that I can easily navigate to the crags.
-### View individual crag and all its routes
+
+- [ ] Display ‘Crags’ tab in the navigation bar
+- [ ] User can click on the ‘Crags’ tab
+- [ ] Once clicked it will direct them to a page with a list of all crags
+
+### View individual crag
   * As an unregistered or registered user, I want to be able to easily view an individual crag on the website
     * When I am on the /crags page, I would like to easily click on a crag link that will redirect me to that individual crag
         * So that I can easily view a specific crag
     * If I know what specific crag I would like to look up I would also like the option to type the name of the crag into the search bar located in the navigation bar at the top of the page
         * When I press enter it will redirect me to that crag's page
             * So the I can easily look up a specific crag
+
+- [ ] Display ‘Crags’ tab in the navigation bar
+- [ ] User can click on the ‘Crags’ tab
+- [ ] Once clicked it will direct them to a page with a list of all crags
+- [ ] When on the crag page there will be a list of crags
+- [ ] User can click on each individual crag
+- [ ] Once clicked it will direct them to the specific crag they chose
+
+- [ ] User can also search a specific crag
+- [ ] All pages will display a search in the navigation bar
+- [ ] User will type in the crag they are looking for
+- [ ] When they press enter it will take them to the specific crag they typed in
+- [ ] If it does not exist then a 404 crag not found page will show
+
 ### View all crags I created
   * As a registered and authorized user, I want to view all of the crags that I have created.
     * From the /home page I would like to easily find the profile button on the navigation bar to redirect myself to my profile page.
         * When on the /my-profile page, I would like to easily find a tab that says ‘my crags’, and when clicked will take me to all the crags that I have created.
             * So that I can view all of the crags I have created with ease.
+
+- [ ] Display a profile icon in the navigation bar
+- [ ] User clicks on the profile icon to get to their profile
+- [ ] Display a ‘my crags’ tab on the user profile
+- [ ] User can click on ‘my crags’ tab
+- [ ] When clicked it will expand and show the crags they have created
+
 ### Edit my crag posts
   * As a registered and authorized user, I want to be able to go into the crags that I have created and be able to edit them. I will only have access to edit the crags I have created.
     * From the /home page I would like to easily find the profile button on the navigation bar to redirect myself to my profile page.
@@ -142,6 +168,24 @@
         * When I enter invalid data on the crag form:
             * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
                 * So that I can try again without needing to refill forms I entered valid data into.
+
+- [ ] Display a profile icon in the navigation bar
+- [ ] User clicks on the profile icon to get to their profile
+- [ ] Display a ‘my crags’ tab on the user profile
+- [ ] User can click on ‘my crags’ tab
+- [ ] When clicked it will expand and show the crags they have created
+- [ ] User can click on a specific crag
+- [ ] When clicked it will redirect them to the crag
+- [ ] User’s crags will display an ‘Edit’ button
+- [ ] Once clicked it will display a form to update the crag
+- [ ] When user correctly enters all fields it will update the crag and go to that crag’s page
+- [ ] If user enters fields incorrectly form will inform them and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
+
+- [ ] User can also type in the search in the navigation bar for the specific crag they want to edit
+- [ ] When on the crags page, as long as it’s the users crag an ‘Edit’ button will be displayed
+- [ ] Once clicked it will display a form to update the crag
+- [ ] When user correctly enters all fields it will update the crag and go to that crag’s page
+- [ ] If user enters fields incorrectly form will inform them and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
 
 # Reviews
 ### Add review on a route
