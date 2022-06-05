@@ -315,6 +315,13 @@
     * I can click on a button that represents a route ("/routes/:routeId"), 
         * and click on a button (that says Review) that allows me to POST a review.
 
+<details>
+    <summary>Acceptance Criteria</summary>
+
+- [ ] Display a user icon/avatar in the navigation bar
+
+</details>
+
 * When I click on Review, I will be redirected to a form ("/:routeId/review") 
     * that allows me to fill out text areas/text labeled 
         * Title, Body, userId, and rating of the route.
@@ -357,3 +364,9 @@
 	    * If "Yes" is clicked, then I will be redirected to the reviews page with my review absent 
                 * from view ("reviews/:reviewsId").
 
+<details>
+    <summary>Acceptance Criteria</summary>
+
+- [ ] Display a user icon/avatar 
+
+</details>
