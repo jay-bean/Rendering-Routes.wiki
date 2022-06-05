@@ -5,12 +5,11 @@
 * Users can sign up, log in, and log out
 * Users can use a demo log in to try the site
 * Users can't use certain features without logging in
-* Logged in users are directed to the home page which displays ???? most recent activity??
+* Logged in users are directed to the home page which displays route and crag posts created by other users and most recent activity
 
 ## 2. Creation of Routes/Crags
 * Users can create climbing routes and crags
 * Users cannot create already existing routes/crags
-* Individual Route pages will have weather info associated to routes location
 
 ## 3. Climb Lists
 * Users can add routes to two personal climbing lists:
@@ -19,7 +18,7 @@
 
 ## 4. Reviews
 * Users can post reviews of and rate climbs they've completed
-* Users can see top 10? reviews on each route page
+* Users can see top 5 reviews on each route page 
 
 ## 5. Status of Climbs
 * Logged in users can see their climb status on each route page
