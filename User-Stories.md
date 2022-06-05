@@ -12,6 +12,8 @@
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my 
          valid entries (except my password).
         * So that I can try again without needing to refill forms I entered valid data into.
+<details>
+    <summary>Acceptance Criteria</summary>
 
 - [ ] Display a ‘sign up’ button on the navigation bar
 - [ ] User clicks the ‘sign up’ button and it takes them to a sign up form
@@ -19,6 +21,8 @@
 - [ ] ’Submit’ button at the bottom of form is displayed
 - [ ] When user correctly enters all fields, when clicked, it will welcome the user and redirect them to the home page
 - [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
+
+</details>
 
 ### Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
