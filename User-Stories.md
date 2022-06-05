@@ -99,11 +99,29 @@
     * when I am on a /routes/:id page:
 	* I can see my climb status: Add to climb list, Want to climb, Have Climbed
 	    * the dropdown should show “Add to climb list” if I have not added to either list
+<details>
+    <summary>Acceptance Criteria</summary>
+
+- [ ] Display links to climb list on logged in user's profile page
+- [ ] User clicks on link and will be redirected to climb list page
+- [ ] A logged in user can see the climb list links on other users profile
+
+</details>
+
 ### Update List
 * As a logged in user I want to be able to update my climb lists or climb status
     * When I am on a ``routes/id:`` page:
 	* I should be able to change/update the climb status by choosing the other option in the dropdown list
         * I should not be able to delete from my lists on this page or from the dropdown menu
+<details>
+    <summary>Acceptance Criteria</summary>
+
+- [ ] A logged in user can see climb status on the route page
+- [ ] User can change climb status by choosing the other option in the drop down menu
+- [ ] Once user updates the status, the route will be removed from the previous list and added to the new list
+
+</details>
+
 ### Delete from List
 * As a logged in user I want to be able to delete from my climb lists
     * When I am on ``/my-climb-list`` page:
