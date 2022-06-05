@@ -1,4 +1,4 @@
-# User Stories
+> > > > # User Stories
 
 # Users/Accounts
 ### Sign up
@@ -12,6 +12,14 @@
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my 
          valid entries (except my password).
         * So that I can try again without needing to refill forms I entered valid data into.
+
+- [ ] Display a ‘sign up’ button on the navigation bar
+- [ ] User clicks the ‘sign up’ button and it takes them to a sign up form
+- [ ] User fills in all required fields
+- [ ] ’Submit’ button at the bottom of form is displayed
+- [ ] When user correctly enters all fields, when clicked, it will welcome the user and redirect them to the home page
+- [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
+
 ### Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
     * When I'm on the ``/login`` page:
@@ -22,6 +30,15 @@
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my 
         valid entries (except my password).
             * So that I can try again without needing to refill forms I entered valid data into.
+
+- [ ] Display a ‘log in’ button on the navigation bar
+- [ ] User clicks the ‘log in’ button and it takes them to a log in page
+- [ ] a link to ‘sign up’ form is below log-in fields in case user doesn’t have an account
+- [ ] User fills in all required fields to log in
+- [ ] ’Submit’ button at the bottom of form is displayed
+- [ ] When user correctly enters all fields, when clicked, it will redirect them to the home page
+- [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
+
 ### Demo user
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the ``/signup`` and ``/login`` pages to allow me to visit the site as a guest without signing up or logging in.
     * When I'm on either the ``/signup`` or ``/login`` pages:
