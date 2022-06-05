@@ -151,14 +151,14 @@
     <summary>Acceptance Criteria</summary>
 
 - [ ] A logged in user can click on the climb list links on their profile page
-- [ ] User will be redirected to their climb lists page which shows all the routes they've added to both lists
-- [ ] There will be a button or option for user to delete individual routes in their lists
-- [ ] When the user clicks on the delete route button, there will be a pop up confirming that the user wants to delete route
-- [ ] If the user clicks on "confirm" the route will be removed from the list
+- [ ] User will be redirected to their climb lists page which shows all the routes user added to both lists
+- [ ] There will be a button or option for the user to delete individual routes in their lists
+- [ ] When the user clicks on the delete individual route button, there will be a pop up to confirm deletion
+- [ ] If the user clicks "confirm" the route will be removed from the list
 - [ ] The user's climb status of the deleted route will be reset on that route's individual page as well
-- [ ] If the user clicks on "I don't want to delete" the pop will close and nothing will happen
-- [ ] There will be a button or option for the user to completely clear either or both list
-- [ ] Upon clicking 'Clear all' the same pop up will ask user to confirm
+- [ ] If the user clicks on "I don't want to delete" the pop up will close and nothing will happen
+- [ ] There will be a button or option for the user to completely clear either or both lists
+- [ ] Upon clicking 'Clear all' the same pop up will ask the user to confirm deletion
 - [ ] The user will not be able to see these delete buttons when viewing other users climb lists
 
 </details>
