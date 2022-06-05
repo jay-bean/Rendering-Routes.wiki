@@ -73,6 +73,16 @@
             * Add to my have climbed
             * Add to my want to climb
             * changing the status will add the route to one of my lists
+<details>
+    <summary>Acceptance Criteria</summary>
+
+- [ ] Display a drop down menu on the route page
+- [ ] Drop down will display "Add to climb list"
+- [ ] User can select between "want to climb" and "have climbed"
+- [ ] Choosing either option will add route to user's climb list
+- [ ] The status of the dropdown menu will remain the same upon refresh/logging back in until user changes it
+
+</details>
 ### View Climb List
 * As a logged in user, I want to be able to view my two climb lists
     * when I’m on my profile, I can click on a link that will redirect me to ``/my-climb-list`` page:
