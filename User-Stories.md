@@ -1,4 +1,4 @@
-> > > > # User Stories
+# User Stories
 
 # Users/Accounts
 ### Sign up
