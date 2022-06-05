@@ -83,6 +83,7 @@
 - [ ] The status of the dropdown menu will remain the same upon refresh/logging back in until user changes it
 
 </details>
+
 ### View Climb List
 * As a logged in user, I want to be able to view my two climb lists
     * when I’m on my profile, I can click on a link that will redirect me to ``/my-climb-list`` page:
