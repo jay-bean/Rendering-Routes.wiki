@@ -58,6 +58,14 @@
     * While on any page of the site:
         * I can log out of my account and be redirected to the home page.
             * So that I can easily log out to keep my information secure.
+<details>
+    <summary>Acceptance Criteria</summary>
+
+- [ ] Display a log out button on the navigation bar
+- [ ] User clicks "log out" and page will be redirected to the home page
+
+</details>
+
 ### Edit Profile
 * As a logged in and authorized user, I want to edit my profile via an easy to find edit button under /my-profile page
 * When I click edit, I'm presented with an edit profile form
