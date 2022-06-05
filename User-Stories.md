@@ -81,6 +81,7 @@
 
 - [ ] Display a log out button on the navigation bar
 - [ ] User clicks "log out" and will be redirected to the home page
+- [ ] All of the necessary privileges a logged in user has are properly revoked
 
 </details>
 
