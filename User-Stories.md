@@ -62,7 +62,7 @@
     <summary>Acceptance Criteria</summary>
 
 - [ ] Display a log out button on the navigation bar
-- [ ] User clicks "log out" and page will be redirected to the home page
+- [ ] User clicks "log out" and will be redirected to the home page
 
 </details>
 
