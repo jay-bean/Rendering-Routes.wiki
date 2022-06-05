@@ -192,6 +192,8 @@
     * When I enter invalid data on the crag form:
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
             * So that I can try again without needing to refill forms I entered valid data into.
+<details>
+    <summary>Acceptance Criteria</summary>
 
 - [ ] Display ‘Crags’ tab in the navigation bar
 - [ ] User can click on the ‘Crags’ tab
@@ -213,14 +215,20 @@
 - [ ] When user correctly enters all fields when clicked it will create the crag and direct user to that crag’s page
 - [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
 
+</details>
+
 ### View all crags
   * As an unregistered or registered user, I want to be able to view all of the crags on the website.
     * When I am on the /home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
         * So that I can easily navigate to the crags.
+<details>
+    <summary>Acceptance Criteria</summary>
 
 - [ ] Display ‘Crags’ tab in the navigation bar
 - [ ] User can click on the ‘Crags’ tab
 - [ ] Once clicked it will direct them to a page with a list of all crags
+
+</details>
 
 ### View individual crag
   * As an unregistered or registered user, I want to be able to easily view an individual crag on the website
@@ -229,6 +237,8 @@
     * If I know what specific crag I would like to look up I would also like the option to type the name of the crag into the search bar located in the navigation bar at the top of the page
         * When I press enter it will redirect me to that crag's page
             * So the I can easily look up a specific crag
+<details>
+    <summary>Acceptance Criteria</summary>
 
 - [ ] Display ‘Crags’ tab in the navigation bar
 - [ ] User can click on the ‘Crags’ tab
@@ -243,17 +253,23 @@
 - [ ] When they press enter it will take them to the specific crag they typed in
 - [ ] If it does not exist then a 404 crag not found page will show
 
+</details>
+
 ### View all crags I created
   * As a registered and authorized user, I want to view all of the crags that I have created.
     * From the /home page I would like to easily find the profile button on the navigation bar to redirect myself to my profile page.
         * When on the /my-profile page, I would like to easily find a tab that says ‘my crags’, and when clicked will take me to all the crags that I have created.
             * So that I can view all of the crags I have created with ease.
+<details>
+    <summary>Acceptance Criteria</summary>
 
 - [ ] Display a profile icon in the navigation bar
 - [ ] User clicks on the profile icon to get to their profile
 - [ ] Display a ‘my crags’ tab on the user profile
 - [ ] User can click on ‘my crags’ tab
 - [ ] When clicked it will expand and show the crags they have created
+
+</details>
 
 ### Edit my crag posts
   * As a registered and authorized user, I want to be able to go into the crags that I have created and be able to edit them. I will only have access to edit the crags I have created.
@@ -268,6 +284,8 @@
         * When I enter invalid data on the crag form:
             * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
                 * So that I can try again without needing to refill forms I entered valid data into.
+<details>
+    <summary>Acceptance Criteria</summary>
 
 - [ ] Display a profile icon in the navigation bar
 - [ ] User clicks on the profile icon to get to their profile
@@ -288,6 +306,8 @@
 - [ ] ’Submit’ button at the bottom of form is displayed
 - [ ] When user correctly enters all fields when clicked it will update the crag and direct user to that crag’s page
 - [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
+
+</details>
 
 # Reviews
 ### Add review on a route
