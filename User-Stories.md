@@ -340,19 +340,31 @@
     * I can click on a button that represents a route ("/routes/:routeId"), 
         * and click on a button (that says Review) that allows me to POST a review.
 
-<details>
-    <summary>Acceptance Criteria</summary>
-
-- [ ] Display a user icon/avatar in the navigation bar
-
-</details>
-
 * When I click on Review, I will be redirected to a form ("/:routeId/review") 
     * that allows me to fill out text areas/text labeled 
         * Title, Body, userId, and rating of the route.
     * Then, once all of the required fields are completed, I can click on submit 
         * to post my review about the route, and then be redirected to the route page
             * with my review visible. ("/routes/:routeId").
+
+<details>
+    <summary>Acceptance Criteria</summary>
+
+- [ ] Display 'Routes' tab in the navigation bar
+- [ ] User can click on 'Routes' tab
+- [ ] Clicking on 'Routes' tab will redirect user to a page of all listed routes (by State?)
+- [ ] User can click on an existing route
+- [ ] User will be redirected to the specific route page that was clicked
+- [ ] 'Post Review' button will be displayed at the top of the page
+- [ ] When clicked, will redirect to a form page to fill out
+- [ ] 'Submit' button will be below all textarea input fields
+- [ ] When there is an value for all input fields, clicking 'Submit' button will create a link with the 'Title' value 
+of the review that any user can view.
+    - If there is an error with any of the input values, there will be an error message explaining which input fields 
+        need to be adjusted to appropriate/acceptable values.
+- [ ] A search navigation bar must be present on all pages (routes) to be able to look for a specific route.
+
+</details>
 
 ### View reviews on a route
 * As a logged in/authorized user, when I'm on the home page ("/"),
@@ -362,6 +374,19 @@
     * I will be redirected to the review in a form status with 
         * Title, Description, Rating,
         * and will see the userId of the use who submitted the review and the routeId.
+
+<details>
+    <summary>Acceptance Criteria</summary>
+
+- [ ] Display 'Routes' tab in the navigation bar
+- [ ] User can click on 'Routes' tab, redirecting to list of all routes
+- [ ] User can click on an individual route
+- [ ] The individual route page will render with a div titled 'Reviews' in an unordered list towards the bottom of the 
+page
+- [ ] User can click on the 'Title' of a Review, and redirect to a review (or keep URL the same, and expand the Review)
+
+
+</details>
 
 ### Edit my reviews
 * As a logged in/authorized user on the home page ("/"), 
@@ -375,6 +400,21 @@
         * When all required fields are filled and changes are made, 
             * I can click on a submit button to POST my changes, 
                 * and be redirected to the reviews page of the route ("/routes/:routeId/reviews").
+
+<details>
+    <summary>Acceptance Criteria</summary>
+
+- [ ] After a User signs in, will be redirected to the home page
+- [ ] User can click on their profile icon and be redirected to their profile page
+- [ ] User can click on 'My Reviews' and be redirected to a list of the reviews by 'Title' they have contributed to routes
+- [ ] User can click on a review to view, and be redirected to the page of the route/review
+- [ ] User can click on their review, and click on a button called 'Edit'
+- [ ] The same form page will render, allowing to make adjustments to the input fields
+- [ ] When user is done, can click on 'Submit' button to submit changes
+- [ ] If there is an error, user will be redirected to the same form page with an error message notifying what needs acceptable inputs
+- [ ] If no error, user will be redirected to the routes page
+
+</details>
 
 ### Delete my reviews
 * As a logged in/authorized user on the home page ("/"),
@@ -392,6 +432,14 @@
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] Display a user icon/avatar 
+- [ ] Display a user icon/avatar in the top right corner of the page by the navigation bar
+- [ ] User can click on their icon to navigate to their profile page
+- [ ] User can click on 'My Reviews' and be redirected to a list of the reviews by 'Title' they have contributed to routes
+- [ ] User can click on a review to view, and be redirected to the page of the route/review
+- [ ] User will see a button 'Delete' at the bottom of the review page
+- [ ] If clicked, User will see a message asking to confirm deletion of their post
+- [ ] 'Confirm' and 'Cancel' options will populate
+    - [ ] 'Confirm' will redirect user to route page with their review removed to reflect changes
+    - [ ] 'Cancel' will redirect user to route page with their review still present
 
 </details>
