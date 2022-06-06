@@ -91,6 +91,17 @@
     * There I can change email, password, biography, username
         * So that I can easily update my profile anytime
 
+<details>
+    <summary>Acceptance Criteria</summary>
+- [ ] 'Edit' button will be listed on profile page
+- [ ] Clicking the 'Edit' button will not redirect user, but instead prompt an edit form 
+- [ ] 'Submit' button at bottom of form is displayed
+- [ ] 'Cancel' button at bottom of form is displayed to cancel any changes
+- [ ] When a user correctly enters all fields, a User can click on the 'Submit' button to submit changes, page loads to show updates
+- [ ] If a user incorrectly enters information, the page should populate an error message listing all errors, while keeping correct info
+
+</details>
+
 # Climb Lists
 ### Add to Climb List
 * As a logged in user, I can add a route to either a "want to climb" list or a "have climbed" list
