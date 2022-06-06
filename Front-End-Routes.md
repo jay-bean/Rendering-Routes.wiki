@@ -12,13 +12,13 @@
 
 # ``/sign-up``
 This page displays a sign up form.
-* ``GET /sign-up``
-* ``POST /sign-up``
+* ``GET /users/sign-up``
+* ``POST /users/sign-up``
 
 # ``/log-in``
 This page displays a log in form.
-* ``GET /log-in``
-* ``POST /log-in``
+* ``GET /users/log-in``
+* ``POST /users/log-in``
 
 # ``/users/:userId``
 This page displays a users information.
