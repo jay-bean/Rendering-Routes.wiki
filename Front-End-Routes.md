@@ -20,6 +20,10 @@ This page displays a log in form.
 * ``GET /users/log-in``
 * ``POST /users/log-in``
 
+# ``/log-out``
+This page displays the home page after logging out an authorized user.
+* ``POST /users/log-out``
+
 # ``/users/:userId``
 This page displays a users information.
 * ``GET /users/:userId``
