@@ -3,7 +3,7 @@
 # Users/Accounts
 ### Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-    * When I'm on the ``/signup`` page:
+    * When I'm on the ``users/sign-up`` page:
         * I would like to be able to enter my username, email, biography and preferred password on a clearly laid out 
         form.
         * I would like the website to log me in upon successful completion of the sign-up form.
@@ -26,7 +26,7 @@
 
 ### Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-    * When I'm on the ``/login`` page:
+    * When I'm on the ``users/log-in`` page:
         * I would like to be able to enter my username/email and password on a clearly laid out form.
         * I would like the website to log me in upon successful completion of the form.
             * So that I can seamlessly access the site's functionality
@@ -48,8 +48,8 @@
 </details>
 
 ### Demo user
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the ``/signup`` and ``/login`` pages to allow me to visit the site as a guest without signing up or logging in.
-    * When I'm on either the ``/signup`` or ``/login`` pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the ``users/sign-up`` and ``users/log-in`` pages to allow me to visit the site as a guest without signing up or logging in.
+    * When I'm on either the ``users/sign-up`` or ``users/log-in`` pages:
         * I can click on a Demo User button to log me in and allow me to view pages but I won't be able to submit any 
         posts
             * So that I can view the site's features and functionality without needing to stop and enter credentials.
@@ -105,7 +105,7 @@
 # Climb Lists
 ### Add to Climb List
 * As a logged in user, I can add a route to either a "want to climb" list or a "have climbed" list
-    * when I'm on a ``routes/id:`` page:
+    * when I'm on a ``routes/:routeId`` page:
 	* there should be a drop down menu that allows me to change climb status 
         * the dropdown menu will include only two options: 
             * Add to my have climbed
@@ -126,7 +126,7 @@
 * As a logged in user, I want to be able to view my two climb lists
     * when I’m on my profile, I can click on a link that will redirect me to ``/my-climb-list`` page:
         * I can see two of my climb lists with all the routes in both lists
-    * when I am on a /routes/:id page:
+    * when I am on a /routes/:routeId page:
 	* I can see my climb status: Add to climb list, Want to climb, Have Climbed
 	    * the dropdown should show “Add to climb list” if I have not added to either list
 <details>
@@ -140,7 +140,7 @@
 
 ### Update List
 * As a logged in user I want to be able to update my climb lists or climb status
-    * When I am on a ``routes/id:`` page:
+    * When I am on a ``routes/routeId`` page:
 	* I should be able to change/update the climb status by choosing the other option in the dropdown list
         * I should not be able to delete from my lists on this page or from the dropdown menu
 <details>
@@ -177,7 +177,7 @@
 # Routes
 ### Add a route post
 * As a registered and authorized user, I want to be able to create a new route post via a post form.
-    * When I'm on the /new-post page:
+    * When I'm on the /routes/new page:
         * I would like to be able to enter a title, description, optional image link, difficulty, type, and protection option.
         * I would like the website to redirect me to my new post upon successful completion of the new-post form.
     * When I enter invalid data on the new-post form:
@@ -223,7 +223,7 @@
 
 ### View all routes
 * As a unregistered or registered user, I want to be able to view a page with all route posts.
-    * When I'm on the /all-routes page:
+    * When I'm on the /routes page:
         * I would like to be able to clearly view all route posts titles and images.
         * I would like the ability to click on any route post and be redirected to its own individual page.
         * So I can explore any route that peaks my interest.
@@ -291,7 +291,7 @@
 # Crags
 ### Add a crag post
   * As a registered and authorized user, I want to be able to easily post a new crag to the website.
-    * When I am on the /home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
+    * When I am on the home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
         * Once redirected to the /crags page I would like to easily find a button that allows me to add a crag to the list of crags.
             * Clicking the add crag button will populate a form that has the fields to fill in to create a new crag. I will fill in the name, location and description of the crag, with an optional image to add. 
             * When I have all of the fields filled out I want an easy to find submit button to add my crag to the page.
@@ -327,7 +327,7 @@
 
 ### View all crags
   * As an unregistered or registered user, I want to be able to view all of the crags on the website.
-    * When I am on the /home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
+    * When I am on the home page, I would like to be able to locate the ‘crags’ option on the navigation bar at the top, and click on it to view all of the crags.
         * So that I can easily navigate to the crags.
 <details>
     <summary>Acceptance Criteria</summary>
@@ -365,7 +365,7 @@
 
 ### View all crags I created
   * As a registered and authorized user, I want to view all of the crags that I have created.
-    * From the /home page I would like to easily find the profile button on the navigation bar to redirect myself to my profile page.
+    * From the home page I would like to easily find the profile button on the navigation bar to redirect myself to my profile page.
         * When on the /my-profile page, I would like to easily find a tab that says ‘my crags’, and when clicked will take me to all the crags that I have created.
             * So that I can view all of the crags I have created with ease.
 <details>
@@ -473,7 +473,7 @@ page
 
 ### Edit my reviews
 * As a logged in/authorized user on the home page ("/"), 
-    * I can click on a link to go to my profile page ("/my-profile/:userId").
+    * I can click on a link to go to my profile page ("/users/:userId").
         * When there, I can see my reviews listed within a div labeled "My Reviews" 
 	    * with the title of my reviews listed as anchored ULs.
 
@@ -501,7 +501,7 @@ page
 
 ### Delete my reviews
 * As a logged in/authorized user on the home page ("/"),
-    * I can click on a link to redirect myself to my profile page ("/my-profile/:userId").
+    * I can click on a link to redirect myself to my profile page ("/users/:userId").
         * When there, I can see my reviews listed within a div labeled "My Reviews"
             * with the title of my reviews listed as anchored ULs
     * If I click on an anchored title, I will be redirected to the review that I posted ("/reviews/:reviewsId").
