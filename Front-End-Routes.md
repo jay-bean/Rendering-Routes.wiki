@@ -40,7 +40,6 @@ This page displays a users climb list.
 # ``/users/:userId/reviews``
 This page displays all the reviews a user made.
 * ``GET /users/:userId/reviews``
-* ``POST /users/:userId/reviews``
 * ``PATCH /users/:userId/reviews``
 * ``DELETE /users/:userId/reviews``
 
