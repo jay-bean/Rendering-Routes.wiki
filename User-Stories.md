@@ -50,24 +50,14 @@
 ### Demo user
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the ``users/sign-up`` and ``users/log-in`` pages to allow me to visit the site as a guest without signing up or logging in.
     * When I'm on either the ``users/sign-up`` or ``users/log-in`` pages:
-        * I can click on a Demo User button to log me in and allow me to view pages but I won't be able to submit any 
-        posts
+        * I can click on a Demo User button to log me in and allow me to view pages and I will be able to submit posts.
             * So that I can view the site's features and functionality without needing to stop and enter credentials.
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] A demo user is created in the database
 - [ ] The demo user has all of the necessary privileges needed to properly interact with the site
-
-- [ ] Display a ‘sign up’ button on the navigation bar
-- [ ] User can click the ‘sign up’ button and it takes them to a sign up page
-- [ ] Display a 'log in as demo user' link on the sign up form
-- [ ] Upon clicking that link, the user is signed in as the demo user and redirected to the home page
-
-- [ ] Display a ‘log in’ button on the navigation bar
-- [ ] User can click the ‘log in’ button and it takes them to a log in page
-- [ ] Display a 'log in as demo user' link on the log in form
-- [ ] Upon clicking that link, the user is signed in as the demo user and redirected to the home page
+- [ ] Display a ‘demo user’ button on the navigation bar
+- [ ] User can click the ‘demo user’ button and redirects them to the home page, logged in as the demo user
 
 </details>
 
@@ -93,11 +83,11 @@
 
 <details>
     <summary>Acceptance Criteria</summary>
-- [ ] 'Edit' button will be listed on profile page
-- [ ] Clicking the 'Edit' button will not redirect user, but instead prompt an edit form 
-- [ ] 'Submit' button at bottom of form is displayed
+- [ ] 'Edit Profile' button will be listed on profile page
+- [ ] Clicking the 'Edit Profile' button will not redirect user, but instead prompt an edit form 
+- [ ] 'Submit Edit' button at bottom of form is displayed
 - [ ] 'Cancel' button at bottom of form is displayed to cancel any changes
-- [ ] When a user correctly enters all fields, a User can click on the 'Submit' button to submit changes, page loads to show updates
+- [ ] When a user correctly enters all fields, a User can click on the 'Submit Edit' button to submit changes, page loads to show updates
 - [ ] If a user incorrectly enters information, the page should populate an error message listing all errors, while keeping correct info
 
 </details>
@@ -115,16 +105,15 @@
     <summary>Acceptance Criteria</summary>
 
 - [ ] Display a drop down menu on the route page
-- [ ] Dropdown will have default display "Add to climb list"
 - [ ] User can select between "want to climb" and "have climbed"
-- [ ] Choosing either option will add that route to the user's chosen climb list
-- [ ] The status of the dropdown menu will remain the same upon refresh/logging back in 
+- [ ] Once a choice is selected, then the status of the route will reflect the selection
+- [ ] Refreshing the route page will still show the status of the route selected by the user
 
 </details>
 
 ### View Climb List
 * As a logged in user, I want to be able to view my two climb lists
-    * when I’m on my profile, I can click on a link that will redirect me to ``/my-climb-list`` page:
+    * when I’m on my profile, I can click on a link that will redirect me to ``/users/:userId/climb-list`` page:
         * I can see two of my climb lists with all the routes in both lists
     * when I am on a /routes/:routeId page:
 	* I can see my climb status: Add to climb list, Want to climb, Have Climbed
