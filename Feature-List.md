@@ -15,10 +15,9 @@
 * Users can add routes to two personal climbing lists:
 1. A history page of completed climbs
 2. A future want to climb list
+* Users can update "climb status", moving or deleting a route from either list
 
 ## 4. Reviews
 * Users can post reviews of and rate climbs they've completed
-
-## 5. Status of Climbs
-* Logged in users can see their climb status on each route page
+* Users can edit and delete reviews they have posted
 
