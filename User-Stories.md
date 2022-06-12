@@ -107,7 +107,6 @@
 - [ ] Display a drop down menu on the route page
 - [ ] User can select between "want to climb" and "have climbed"
 - [ ] Once a choice is selected, then the status of the route will reflect the selection
-- [ ] Refreshing the route page will still show the status of the route selected by the user
 
 </details>
 
@@ -116,8 +115,7 @@
     * when I’m on my profile, I can click on a link that will redirect me to ``/users/:userId/climb-list`` page:
         * I can see two of my climb lists with all the routes in both lists
     * when I am on a /routes/:routeId page:
-	* I can see my climb status: Add to climb list, Want to climb, Have Climbed
-	    * the dropdown should show “Add to climb list” if I have not added to either list
+	* I can see my climb status
 <details>
     <summary>Acceptance Criteria</summary>
 
@@ -128,14 +126,12 @@
 </details>
 
 ### Update List
-* As a logged in user I want to be able to update my climb lists or climb status
-    * When I am on a ``routes/routeId`` page:
-	* I should be able to change/update the climb status by choosing the other option in the dropdown list
-        * I should not be able to delete from my lists on this page or from the dropdown menu
+* As a logged in user on my profile page, I want to be able to update my climb lists or climb status
+
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] A logged in user can see climb status for each route on that individual route page
+- [ ] A logged in user can see climb status for each route on their profile page
 - [ ] User can change climb status by choosing the other option in the dropdown menu
 - [ ] Once user updates their status, the route will be removed from the previous list and added to the new list
 
