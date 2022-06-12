@@ -119,21 +119,22 @@
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] A logged in user can click on the climb lists links on their profile page
-- [ ] User will be redirected to their climb lists page which will display all the routes user has added to both lists
-- [ ] User can see the climb lists links on other users profile pages
+- [ ] A logged in user can click on the climb list link on their profile page
+- [ ] User will be redirected to their climb list page which will display all the routes the user added
+- [ ] User can see the climb list link on other users profile pages and be able to view their climb lists as well
 
 </details>
 
 ### Update List
 * As a logged in user on my profile page, I want to be able to update my climb lists or climb status
+    * when I'm on my climb list page, I can update to want to climb routes to have climbed
 
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] Logged in user can see their climb status for each route on their climb list page
-- [ ] User can change the status on their climb list page by clicking on "Add to have climbed"
-- [ ] Once the user updates their status, the route will be removed from the previous list and added to the new list
+- [ ] A logged in user can see their climb status for each route on their climb list page
+- [ ] User can change the status by clicking on "Add to have climbed"
+- [ ] Once the user updates their status, the route will be removed from their want to climb list to their have climbed list
 
 </details>
 
@@ -141,13 +142,12 @@
 * As a logged in user I want to be able to delete from my climb lists
     * When I am on ``users/:userId/climb-list`` page:
 	* I should be able to delete individual routes in either climb list
-	* I should be able to completely reset/clear either or both climb lists
 
 <details>
     <summary>Acceptance Criteria</summary>
 
 - [ ] There will be a button for the user to delete individual routes on their climb list page
-- [ ] When the user clicks on the delete route button, the route will be removed from the list
+- [ ] When the user clicks on the delete button, the route will be removed from the list
 - [ ] The user's climb status of the deleted route will be reset on that route's individual page as well
 - [ ] The user will not be able to see these delete buttons when viewing other users climb lists
 
