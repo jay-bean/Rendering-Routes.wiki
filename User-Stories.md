@@ -119,9 +119,9 @@
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] Display links to climb lists on logged in user's profile page
-- [ ] User clicks on link and will be redirected to climb lists page
-- [ ] A logged in user can see the climb lists links on other users profile pages
+- [ ] A logged in user can click on the climb lists links on their profile page
+- [ ] User will be redirected to their climb lists page which will display all the routes user has added to both lists
+- [ ] User can see the climb lists links on other users profile pages
 
 </details>
 
@@ -131,30 +131,24 @@
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] A logged in user can see climb status for each route on their profile page
-- [ ] User can change climb status by choosing the other option in the dropdown menu
-- [ ] Once user updates their status, the route will be removed from the previous list and added to the new list
+- [ ] Logged in user can see their climb status for each route on their climb list page
+- [ ] User can change the status on their climb list page by clicking on "Add to have climbed"
+- [ ] Once the user updates their status, the route will be removed from the previous list and added to the new list
 
 </details>
 
 ### Delete from List
 * As a logged in user I want to be able to delete from my climb lists
-    * When I am on ``/my-climb-list`` page:
+    * When I am on ``users/:userId/climb-list`` page:
 	* I should be able to delete individual routes in either climb list
 	* I should be able to completely reset/clear either or both climb lists
 
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] A logged in user can click on the climb lists links on their profile page
-- [ ] User will be redirected to their climb lists page which will display all the routes user has added to both lists
-- [ ] There will be a button or option for the user to delete individual routes in their lists
-- [ ] When the user clicks on the delete individual route button, there will be a pop up to confirm deletion
-- [ ] If the user clicks "confirm", the route will be removed from the list
+- [ ] There will be a button for the user to delete individual routes on their climb list page
+- [ ] When the user clicks on the delete route button, the route will be removed from the list
 - [ ] The user's climb status of the deleted route will be reset on that route's individual page as well
-- [ ] If the user clicks on "I don't want to delete" the pop up will close and nothing will happen
-- [ ] There will be a button or option for the user to completely clear either or both lists
-- [ ] Upon clicking 'Clear all' the same pop up will ask the user to confirm deletion
 - [ ] The user will not be able to see these delete buttons when viewing other users climb lists
 
 </details>
