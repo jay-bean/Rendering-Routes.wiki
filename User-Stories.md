@@ -156,7 +156,7 @@
 # Routes
 ### Add a route post
 * As a registered and authorized user, I want to be able to create a new route post via a post form.
-    * When I'm on the /routes/new page:
+    * When I'm on the /routes/add page:
         * I would like to be able to enter a title, description, optional image link, difficulty, type, and protection option.
         * I would like the website to redirect me to my new post upon successful completion of the new-post form.
     * When I enter invalid data on the new-post form:
@@ -177,11 +177,10 @@
 </details>
 
 ### View individual route
-* As a unregistered or registered user, I want to be able to view an individual route post.
+* As an unregistered or registered user, I want to be able to view an individual route post.
     * When I'm on the /routes/:routeId page:
         * I would like to be able to clearly view the posts title, description, image, difficulty, type, and protection information.
-        * I would like to view other users comments in a clearly ordered list.
-        * I would like to view the routes rating.
+        * I would like to view other users reviews in a clearly ordered list.
 
 <details>
     <summary>Acceptance Criteria</summary>
@@ -192,19 +191,13 @@
 - [ ] User can click on each individual route
 - [ ] Once clicked it will direct them to a page with the specific route they chose via :routeId
 
-- [ ] User can also search for a specific route
-- [ ] All pages will display a search in the navigation bar
-- [ ] User will type in the route they are looking for
-- [ ] When they press enter it will take them to a page displaying routes that match the search via regex
-- [ ] If no route posts match the search, "No routes found with the name 'searched name' have been found" will be displayed.
-
 </details>
 
 ### View all routes
-* As a unregistered or registered user, I want to be able to view a page with all route posts.
+* As an unregistered or registered user, I want to be able to view a page with all the routes.
     * When I'm on the /routes page:
-        * I would like to be able to clearly view all route posts titles and images.
-        * I would like the ability to click on any route post and be redirected to its own individual page.
+        * I would like to be able to clearly view all of the routes.
+        * I would like the ability to click on any route name and be redirected to its own individual page.
         * So I can explore any route that peaks my interest.
 
 <details>
@@ -218,28 +211,29 @@
 
 ### View all routes I as a user created
 * As a registered user, I want to be able to view a page with all of my created route posts.
-    * When I'm on the /my-routes page:
+    * When I'm on the /users/:userId profile page:
         * I would like to be able to clearly view all route posts that I have created with their respective titles.
-        * I would like the option to edit or delete each of my route posts.
         * I would like to be redirected to the individual route post upon clicking the respective list item.
+        * Where I can then view and edit my route.
 
 <details>
     <summary>Acceptance Criteria</summary>
 
 - [ ] Display a profile button in the navigation bar
 - [ ] User can click on the profile button to get to their profile
-- [ ] Display a ‘my routes’ tab on the user profile
-- [ ] User can click on ‘my routes’ tab
-- [ ] When clicked it will expand and show a list of routes they have created
+- [ ] Display a ‘Users Routes’ section on the user profile
+- [ ] User can scroll to view all routes they have created.
+- [ ] User can click a route that will redirect them to the respective route
 
 </details>
 
 ### Edit my route posts
 * As a registered user, I want to be able to edit an individual route post that I have created via an edit form.
     * When I'm on the /routes/:routeId page:
-        * I would like a clearly laid out form of every element in the post.
-        * I would like a cancel button that hides the edit form.
-        * I would like a clear submit button with a confirmation pop-up.
+        * I would like an easy to find edit button
+        * When clicked a clearly laid out form to update my route will pop up.
+        * I would like a cancel button that hides the edit form and cancels any changes I made.
+        * I would like a clear submit button.
         * So I can confirm my new route details.
 
 <details>
@@ -247,22 +241,15 @@
 
 - [ ] Display a profile button in the navigation bar
 - [ ] User can click on the profile button to get to their profile
-- [ ] Display a ‘my routes’ tab on the user profile
-- [ ] User can click on ‘my routes’ tab
-- [ ] When clicked it will expand and show the routes they have created
+- [ ] Display a ‘Users Routes’ section on the user profile
+- [ ] User can scroll to see all routes they have created
 - [ ] User can click on a specific route
-- [ ] When clicked it will redirect them to the route
+- [ ] When clicked it will redirect them to that route
 - [ ] User’s route will display an ‘Edit’ button
 - [ ] Once clicked it will display a form to update the route
 - [ ] ’Submit’ button at the bottom of form is displayed
+- [ ] 'Cancel' button is also displayed
 - [ ] When user correctly enters all fields when clicked it will update the crag and direct user to that crag’s page
-- [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
-
-- [ ] User can also type in the search in the navigation bar for the specific crag they want to edit
-- [ ] When on the crags page, as long as it’s the users crag an ‘Edit’ button will be displayed
-- [ ] Once clicked it will display a form to update the crag
-- [ ] ’Submit’ button at the bottom of form is displayed
-- [ ] When user correctly enters all fields and submits, the form will update the route in the database and direct user to that route’s page
 - [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
 
 </details>
