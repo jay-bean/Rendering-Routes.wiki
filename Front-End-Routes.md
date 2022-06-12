@@ -5,7 +5,6 @@
     * Home page will look different depending on if user is logged in or not
 * Route to sign up form: ``GET /sign-up``
 * Route to log in form: ``GET /log-in``
-* Redirect back to home after logging out: ``GET /log-out``
 * Route to page with all crags: ``GET /crags``
 * Route to page with all routes: ``GET /routes``
 
@@ -20,9 +19,9 @@ This page displays a log in form.
 * ``GET /users/log-in``
 * ``POST /users/log-in``
 
-# ``/log-out``
-This page displays the home page after logging out an authorized user.
-* ``POST /users/log-out``
+# ``/users``
+This page displays all users.
+* ``GET /users``
 
 # ``/users/:userId``
 This page displays a users information.
