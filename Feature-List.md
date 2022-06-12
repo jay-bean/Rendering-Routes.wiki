@@ -18,25 +18,7 @@
 
 ## 4. Reviews
 * Users can post reviews of and rate climbs they've completed
-* Users can see top 5 reviews on each route page 
 
 ## 5. Status of Climbs
 * Logged in users can see their climb status on each route page
 
-## 6. Production of README
-* Brief explanation of what the app is and does
-* Link to live site
-* Link to wiki docs
-* Discussion of technologies used
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
-
-## 7. Bonus Features
-* Tags: can access list of climbs grouped by tags
-* 
-
-## Other Things to consider
-* adding friends 
-* likes/comments on recent activity/reviews
-* browse --> recommended/top/new climbs, can include tags
