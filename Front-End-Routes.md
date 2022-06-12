@@ -65,6 +65,10 @@ This page displays all known routes.
 This page displays an individual route.
 * ``GET /routes/:routeId``
 
-# ``/routes/new``
+# ``/routes/add``
 This page displays a route post form.
-* ``GET /routes/new``
+* ``GET /routes/add``
+
+# ``/contact-us``
+This page displays the development team's contact information.
+* ``GET /contact-us``
