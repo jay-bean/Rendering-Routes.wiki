@@ -278,16 +278,10 @@
 - [ ] When user correctly enters all fields when clicked it will create the crag and direct user to that crag’s page
 - [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
 
-- [ ] Display a profile icon in the navigation bar
-- [ ] User clicks on the profile icon to get to their profile
-- [ ] Display a ‘my crags’ tab on the user profile
-- [ ] User can click on ‘my crags’ tab
-- [ ] When clicked it will expand and show the crags they have created
-- [ ] ‘Add Crag’ button is displayed at the top
-- [ ] When clicked it will redirect them to a form to fill out
-- [ ] ’Submit’ button at the bottom of form is displayed
-- [ ] When user correctly enters all fields when clicked it will create the crag and direct user to that crag’s page
-- [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
+- [ ] Display a 'my profile' button in the navigation bar
+- [ ] User clicks on the profile button to get to their profile
+- [ ] Display a ‘my crags’ section on the user profile
+- [ ] Section displays all crags the user has posted, with links that can redirect the user to those posts
 
 </details>
 
@@ -321,12 +315,6 @@
 - [ ] User can click on each individual crag
 - [ ] Once clicked it will direct them to the specific crag they chose
 
-- [ ] User can also search a specific crag
-- [ ] All pages will display a search in the navigation bar
-- [ ] User will type in the crag they are looking for
-- [ ] When they press enter it will take them to the specific crag they typed in
-- [ ] If it does not exist then a 404 crag not found page will show
-
 </details>
 
 ### View all crags I created
@@ -337,11 +325,10 @@
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] Display a profile icon in the navigation bar
-- [ ] User clicks on the profile icon to get to their profile
-- [ ] Display a ‘my crags’ tab on the user profile
-- [ ] User can click on ‘my crags’ tab
-- [ ] When clicked it will expand and show the crags they have created
+- [ ] Display a 'my profile' button in the navigation bar
+- [ ] User clicks on the profile button to get to their profile
+- [ ] Display a ‘my crags’ section on the user profile
+- [ ] Section displays all crags the user has posted, with links that can redirect the user to those posts
 
 </details>
 
@@ -361,11 +348,9 @@
 <details>
     <summary>Acceptance Criteria</summary>
 
-- [ ] Display a profile icon in the navigation bar
-- [ ] User clicks on the profile icon to get to their profile
-- [ ] Display a ‘my crags’ tab on the user profile
-- [ ] User can click on ‘my crags’ tab
-- [ ] When clicked it will expand and show the crags they have created
+- [ ] Display a 'my profile' button in the navigation bar
+- [ ] User clicks on 'my profile' button to get to their profile
+- [ ] Display crag section that lists all crag posts the user has created
 - [ ] User can click on a specific crag
 - [ ] When clicked it will redirect them to the crag
 - [ ] User’s crags will display an ‘Edit’ button
@@ -374,7 +359,6 @@
 - [ ] When user correctly enters all fields when clicked it will update the crag and direct user to that crag’s page
 - [ ] If user enters fields incorrectly, when the submit button is clicked, it will inform the user of incorrect fields and ask them to correct their mistakes, while keeping the information that was correct so they don’t have to type it in again
 
-- [ ] User can also type in the search in the navigation bar for the specific crag they want to edit
 - [ ] When on the crags page, as long as it’s the users crag an ‘Edit’ button will be displayed
 - [ ] Once clicked it will display a form to update the crag
 - [ ] ’Submit’ button at the bottom of form is displayed
